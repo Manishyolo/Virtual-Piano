@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100%;
+}
+main{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.piano-container{
+    width: 80%;
+    height: 60vh;
+    background-color: black;
+    border-radius: 1vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content:end;
+    position: relative;
+    padding: 1vw;
+}
+.name{
+    position: absolute;
+    left: 2%;
+    top: 2%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif  
+    ;
+    font-style: italic;
+    color: white;
+}
+
+.key-container{
+    width: 100%;
+    height: 80%;
+    background-color: white;
+    border-radius: 1vw;
+    display: flex;
+    flex-direction: row;
+    gap: .1vw;
+    position: relative;
+}
+.white-key{
+    width: 5vw;
+    height: 90%;
+    background-color: white;
+    border-radius: 1vw;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: black;
+    font-size: 2vw;
+    text-align: end;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding: 1vw;
+    flex: 1;
+    cursor: pointer;
+    transition: 0.1s ease all;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+.black-key-container{
+     width: 100%;
+    height: 55%;
+    background-color:transparent;
+    position: absolute;
+ display: flex;
+          flex-direction: row;
+          align-items: center;
+          justify-content: center;
+          gap: 3.2vw;
+
+z-index: 2;
+    .black-key{
+          width: 4vw;
+          height: 100%;
+          background-color: black;
+          border-bottom-left-radius: 1vw ;
+          border-bottom-right-radius: 1vw;
+          box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+          transition: 0.3s ease all;
+          color: white;
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+          font-weight: 400;
+          transform: translateY(-10%);
+          cursor: pointer;
+    font-size: 2vw;
+    text-align: end;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding: 1vw;
+         
+    } 
+}
+
